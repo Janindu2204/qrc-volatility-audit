@@ -1,0 +1,33 @@
+Test 11: train-only Trig2 surrogate as a forecasting pipeline (retrospective, descriptive)
+
+QR1: validation-selected instance index 50; basis 883 columns; training rows 3..567 (565); fit 0.03s
+  holdout feature error: max 2.220177e-01, RMS 2.140458e-02, mean 9.327541e-03
+  holdout R^2 per feature: min -0.672340, median 0.965535, max 0.998633
+  share of holdout input values outside the training range: 0.0880
+  MSE: exact 0.106351  surrogate 0.109540  ratio surrogate/exact 1.0300 [1.0044, 1.0642]  DM p 0.0384  -> not shown equivalent
+  QLIKE: exact 0.257443  surrogate 0.263173  ratio surrogate/exact 1.0223 [1.0016, 1.0433]  DM p 0.0502  -> not shown equivalent
+  max |surrogate forecast - exact forecast| (log RV): 3.163254e-01
+
+QR2: validation-selected instance index 96; basis 883 columns; training rows 3..567 (565); fit 0.03s
+  holdout feature error: max 3.226868e-01, RMS 2.013540e-02, mean 7.272497e-03
+  holdout R^2 per feature: min -1.918649, median 0.989327, max 0.999213
+  share of holdout input values outside the training range: 0.0583
+  MSE: exact 0.107318  surrogate 0.123344  ratio surrogate/exact 1.1493 [1.0570, 1.2751]  DM p 0.0051  -> not shown equivalent
+  QLIKE: exact 0.279342  surrogate 0.305800  ratio surrogate/exact 1.0947 [1.0227, 1.1991]  DM p 0.0162  -> not shown equivalent
+  max |surrogate forecast - exact forecast| (log RV): 4.976987e-01
+
+ADDENDUM A2 (post hoc): surrogate fitted on 12,000 synthetic windows of independently drawn training months (rows 0..567)
+
+QR1: instance index 50; 12000 synthetic windows; reservoir simulation 97.4s, least-squares fit 1.32s
+  holdout feature error: max 1.216333e-01, RMS 9.741076e-03, mean 4.370672e-03
+  holdout R^2 per feature: min 0.886125, median 0.988665, max 0.999414
+  MSE: exact 0.106351  surrogate 0.105859  ratio surrogate/exact 0.9954 [0.9867, 1.0040]  DM p 0.3223  -> practically equivalent
+  QLIKE: exact 0.257443  surrogate 0.256328  ratio surrogate/exact 0.9957 [0.9840, 1.0066]  DM p 0.4628  -> practically equivalent
+  max |surrogate forecast - exact forecast| (log RV): 7.921936e-02
+
+QR2: instance index 96; 12000 synthetic windows; reservoir simulation 62.8s, least-squares fit 0.83s
+  holdout feature error: max 1.960911e-01, RMS 7.353966e-03, mean 2.327584e-03
+  holdout R^2 per feature: min 0.913582, median 0.998330, max 0.999943
+  MSE: exact 0.107318  surrogate 0.111103  ratio surrogate/exact 1.0353 [1.0047, 1.0752]  DM p 0.0661  -> not shown equivalent
+  QLIKE: exact 0.279342  surrogate 0.290008  ratio surrogate/exact 1.0382 [1.0047, 1.0799]  DM p 0.0712  -> not shown equivalent
+  max |surrogate forecast - exact forecast| (log RV): 5.110056e-01

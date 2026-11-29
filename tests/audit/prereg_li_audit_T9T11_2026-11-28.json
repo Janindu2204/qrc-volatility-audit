@@ -1,0 +1,31 @@
+{
+ "status": "FROZEN 2026-11-28 before any Test 9, 10 or 11 run. Changes only by dated addendum.",
+ "date_frozen": "2026-11-28",
+ "nature": "Retrospective robustness analyses on a historical period (test months 1997-08 to 2017-12) that has already been examined in Tests 1-8. They are not a fresh out-of-sample test and are not a substitute for the registered Tests 2-8, which stay unchanged. Requested by mentor review (IEEE_Access_Prioritized_Revision_Tasks, tasks 1, 4 and 7).",
+ "known_before_freezing": "All results of Tests 1-8 and addendum A1 are known, including: published instances rank 5th and 7th of 100 on test MSE; validation-selected instances (published inputs) have test MSE 0.1064 (QR1) and 0.1073 (QR2); forward selection scored on validation with the published instances (T4b) selects RV,TB,SMB,IP,DP,STR,RV_q (QR1, test MSE 0.1253) and RV_a,RV,MKT,IP,TB,EP,DP (QR2, 0.1127); train-only scaling on rows 0..570 changes test MSE by under 2%. No Test 9-11 output has been computed.",
+ "T9_joint_selection": {
+  "scaling": "Every input column min-max scaled with min and max from rows 0..450 only (the training part of the first validation window), mapped to the range the column has in the authors' file ([0,1], [-1,1] or [-1,0]; IP and INF, not min-max scaled in the file, unchanged), clipped. The target column RV is left as published (a fixed linear map of log RV), so losses stay in log-RV units.",
+  "candidates": "DP, EP, MKT, SMB, HML, TB, DEF, IP, INF, RV, STR, RV_q, RV_a (13).",
+  "search": "For each design (QR1 vnode=1, QR2 vnode=2) and each of the 100 published coupling instances: forward selection of exactly 7 inputs (one per input qubit, as in the published design), in the order added. Each candidate set is scored by validation MSE (rows 451..570, each forecast by ridge on the preceding 451 months, no intercept), minimised over the ridge grid lambda in {1e-8, 1e-6, 1e-4, 1e-3, 1e-2, 1e-1, 1}. Ties broken by candidate order above. Rows 571..815 are not computed during the search.",
+  "selection": "The instance whose final 7-input set has the lowest validation MSE is selected, with its inputs, input order and lambda. All choices are written to out/T9_selection.json before any test-row feature is computed.",
+  "evaluation": "The selected configuration is run over all 816 rows; rolling ridge on 571 months with the selected lambda, 245 test forecasts, as in Test 2.",
+  "controls": "Same selected inputs and scaling, each control chosen on the same validation window: ESN-tuned (27-point grid as in Test 3, best of 100 instances on validation), RandTrig and RFF with a constant column (addendum A1 form, best of 100 on validation; RFF bandwidth from {0.3,1,3}), Trig2 (lambda from {1e-4..10} on validation), QR-J0 (zero couplings, lambda from the T9 grid on validation), AR(3), HAR(1,3,12). For QR1 the controls have 10 readout columns, for QR2 20. AR(3) and HAR use only RV and are identical to Test 2.",
+  "statistics": "Loss ratios (selected reservoir over control) with 95% stationary-bootstrap intervals (block 6, 5000 resamples), Newey-West DM (lag 4), Holm over the 7 controls, for squared error on log RV (primary) and QLIKE on variance exp(2 log RV) (secondary). Verdict labels as in Test 3: better/worse if Holm p<0.05, equivalent if the interval lies inside [0.97,1.03], otherwise inconclusive.",
+  "decision": "Same rule as Test 3: the claim is supported only if the selected reservoir has lower primary loss than all 7 controls with Holm p<0.05. Every outcome is reported, including any quantum gain.",
+  "release_lag_sensitivity": "Descriptive: re-evaluate the selected configurations (no re-selection) with IP and INF lagged one extra month, if selected, to respect publication delay. Data revisions cannot be checked (no vintage data) and are stated as a limitation."
+ },
+ "T10_inference_sensitivity": {
+  "grid": "Stationary-bootstrap mean block length in {3, 6, 12} and Newey-West lag in {2, 4, 8} (9 settings; 6 and 4 are the registered values).",
+  "families": "(a) Test 3 comparison (validation-selected reservoir with published inputs vs the 7 controls in addendum A1 form), QR1 and QR2, both losses; (b) the Test 9 table.",
+  "output": "For each family and setting: ratio interval and Holm p for every comparison and the count of Holm-significant comparisons. Descriptive; registered results stay primary.",
+  "power": "Repeat the Test 6 power simulation (formula, 2000 replications, block 6, DM lag 4 unchanged) with the competitor-benchmark error correlation set to 0.85, 0.90 and 0.95 instead of the empirical value, Li et al. design, delta from 5% to 30% in 1% steps; report 80%-power MDE for a single test and Holm 1 of 7."
+ },
+ "T11_surrogate_pipeline": {
+  "design": "For the validation-selected QR1 and QR2 instances of Test 2 (published inputs, published scaling): fit each reservoir readout feature by least squares on the order-2 multilinear trigonometric basis (883 columns of the 21 lagged inputs), using training rows 3..567 only (rows 568..570 dropped so no training row shares an input month with a test row). Ridge 1e-10 for numerical stability.",
+  "holdout": "Frozen surrogate applied to rows 571..815 (chronological holdout). Report unrounded maximum and RMS absolute feature error, per-feature R^2, fit time, basis size, and the share of holdout input values outside the training range.",
+  "forecast": "Replace the exact features by surrogate features on all rows and run the Test 2 readout (rolling ridge, 571 months, lambda 1e-8). Report test MSE and QLIKE of the surrogate pipeline and its loss ratio to the exact reservoir with the Test 2 interval and DM machinery.",
+  "rule": "Descriptive. Called a practically equivalent forecasting pipeline only if the surrogate/exact loss-ratio interval lies inside [0.97,1.03] for both losses."
+ },
+ "student_predictions": "Not provided.",
+ "scripts": ["li_lib.py", "stats_lib.py", "t2t3_run.py", "ctrlfix_run.py", "t4_run.py", "t9_run.py", "t9_report.py", "t10_run.py", "t11_run.py"]
+}

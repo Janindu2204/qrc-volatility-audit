@@ -25,8 +25,8 @@ typing_extensions==4.16.0
 urllib3==2.7.0
 wrapt==2.4.0
 # additional packages used by the audit code
-arch
-h5py
-qiskit
-qiskit-aer
-qiskit-ibm-runtime
+arch==8.0.0
+h5py==3.16.0
+qiskit==2.6.2
+qiskit-aer==0.18.2
+qiskit-ibm-runtime==0.52.0

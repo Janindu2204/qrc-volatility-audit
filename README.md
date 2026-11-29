@@ -6,8 +6,8 @@ Archived releases: v1.1 doi:10.5281/zenodo.24444274 (current, adds the gain-conc
 
 Code, registrations, results and manuscript for the paper:
 
-> S. J. I. Sandanayaka, M. Edirisooriya, A. Aponso and A. Gammanpila, "Does a Quantum Reservoir Computing Advantage in Volatility Forecasting Survive Honest Evaluation? A
-> Pre-Registered Audit" (manuscript, 2026).
+> S. J. I. Sandanayaka, A. Gammanpila, A. Aponso and M. Edirisooriya, "Auditing Quantum Reservoir Computing for Realized
+> Volatility Forecasting" (manuscript, 2026).
 
 The audited study is Q. Li, C. Mukhopadhyay, A. Bayat, A. Habibnia, "Quantum reservoir computing for realized volatility
 forecasting", Phys. Rev. Research 8, 023028 (2026), doi:10.1103/rbj7-4wnq.

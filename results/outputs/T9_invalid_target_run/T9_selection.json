@@ -1,0 +1,32 @@
+{
+ "QR1": {
+  "instance": 51,
+  "inputs": [
+   "RV",
+   "RV_a",
+   "SMB",
+   "RV_q",
+   "MKT",
+   "HML",
+   "IP"
+  ],
+  "lam": 1e-08,
+  "val_mse_scaled": 0.012825999999742358
+ },
+ "QR2": {
+  "instance": 69,
+  "inputs": [
+   "RV",
+   "RV_a",
+   "MKT",
+   "RV_q",
+   "SMB",
+   "HML",
+   "IP"
+  ],
+  "lam": 0.01,
+  "val_mse_scaled": 0.012970033029270987
+ },
+ "frozen_at": "2026-11-28T20:57:40+0000",
+ "note": "Written before any test-row feature of Test 9 was computed."
+}

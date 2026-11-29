@@ -1,0 +1,6 @@
+{
+ "status": "FROZEN 2026-11-28 after the registered Test 11 result was seen (post-hoc addendum A2). Test 11 as registered stays the primary result.",
+ "known_before_freezing": "Registered Test 11: surrogate fitted on 565 training rows (fewer rows than its 883 basis columns) gives holdout MSE ratios surrogate/exact of 1.030 [1.004,1.064] (QR1) and 1.149 [1.057,1.275] (QR2), QLIKE 1.022 and 1.095; holdout feature R^2 median 0.966 and 0.989.",
+ "change": "Fit the same 883-column Trig2 surrogate on 12,000 synthetic input windows in which each of the three lags is an independently drawn real month from training rows 0..567 (seed 20261128); the reservoir is a known deterministic map, so its features can be computed on any window. No test-period input is used. Everything else (holdout rows 571..815, readout, statistics, equivalence rule) as registered in T11.",
+ "scripts": ["t11_run.py"]
+}

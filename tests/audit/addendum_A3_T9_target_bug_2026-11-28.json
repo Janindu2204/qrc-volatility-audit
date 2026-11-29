@@ -1,0 +1,7 @@
+{
+ "status": "FROZEN 2026-11-28 after a coding error was found in the first Test 9 run. The registration prereg_li_audit_T9T11_2026-11-28.json is unchanged.",
+ "error": "t9_run.py took the target from the rescaled data frame, so the RV target was min-max rescaled with rows 0..450 and clipped, contrary to the registration ('The target column RV is left as published'). The search therefore scored candidates against the wrong target, and test forecasts were on the wrong scale (mean error +0.60 log RV for every model, including all classical controls).",
+ "what_was_seen": "The frozen (invalid) selection and the test-period losses of the invalid run (all models about 0.51 MSE against 0.116 for HAR). Nothing in them depends on the corrected target.",
+ "fix": "Target taken from the published data in the search, the test evaluation and the controls; inputs rescaled as registered. The search and evaluation are re-run unchanged otherwise. The invalid run's files are kept in out/T9_buggy_target_run/.",
+ "scripts": ["t9_run.py"]
+}

@@ -1,0 +1,17 @@
+Test 11: train-only Trig2 surrogate as a forecasting pipeline (retrospective, descriptive)
+
+QR1: validation-selected instance index 50; basis 883 columns; training rows 3..567 (565); fit 0.14s
+  holdout feature error: max 2.220177e-01, RMS 2.140458e-02, mean 9.327541e-03
+  holdout R^2 per feature: min -0.672340, median 0.965535, max 0.998633
+  share of holdout input values outside the training range: 0.0880
+  MSE: exact 0.106351  surrogate 0.109540  ratio surrogate/exact 1.0300 [1.0044, 1.0642]  DM p 0.0384  -> not shown equivalent
+  QLIKE: exact 0.257443  surrogate 0.263173  ratio surrogate/exact 1.0223 [1.0016, 1.0433]  DM p 0.0502  -> not shown equivalent
+  max |surrogate forecast - exact forecast| (log RV): 3.163254e-01
+
+QR2: validation-selected instance index 96; basis 883 columns; training rows 3..567 (565); fit 0.41s
+  holdout feature error: max 3.226868e-01, RMS 2.013540e-02, mean 7.272497e-03
+  holdout R^2 per feature: min -1.918649, median 0.989327, max 0.999213
+  share of holdout input values outside the training range: 0.0583
+  MSE: exact 0.107318  surrogate 0.123344  ratio surrogate/exact 1.1493 [1.0570, 1.2751]  DM p 0.0051  -> not shown equivalent
+  QLIKE: exact 0.279342  surrogate 0.305800  ratio surrogate/exact 1.0947 [1.0227, 1.1991]  DM p 0.0162  -> not shown equivalent
+  max |surrogate forecast - exact forecast| (log RV): 4.976987e-01

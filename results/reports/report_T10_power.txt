@@ -1,0 +1,8 @@
+Part (power): Test 6 simulation (competitor error = k*e_HAR + s*u, k = rho*sqrt(1-delta), s = sd*sqrt((1-delta)(1-rho^2)),
+u = standardized stationary-bootstrap resample of HAR errors, block 6, DM lag 4, 2000 replications), rho fixed instead of empirical
+  QR1 rho=0.85  80%-power MDE  single: 18%   Holm 1 of 7: 24%
+  QR1 rho=0.90  80%-power MDE  single: 16%   Holm 1 of 7: 20%
+  QR1 rho=0.95  80%-power MDE  single: 12%   Holm 1 of 7: 15%
+  QR2 rho=0.85  80%-power MDE  single: 18%   Holm 1 of 7: 24%
+  QR2 rho=0.90  80%-power MDE  single: 16%   Holm 1 of 7: 20%
+  QR2 rho=0.95  80%-power MDE  single: 12%   Holm 1 of 7: 15%

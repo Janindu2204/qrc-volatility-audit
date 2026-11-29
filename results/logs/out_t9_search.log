@@ -1,0 +1,52 @@
+search 10/200 instances done, 786s
+search 20/200 instances done, 1478s
+search 30/200 instances done, 1594s
+search 40/200 instances done, 2252s
+search 50/200 instances done, 2421s
+search 60/200 instances done, 3041s
+search 70/200 instances done, 3318s
+search 80/200 instances done, 3899s
+search 90/200 instances done, 4258s
+search 100/200 instances done, 4845s
+search 110/200 instances done, 5579s
+search 120/200 instances done, 6387s
+search 130/200 instances done, 7015s
+search 140/200 instances done, 7785s
+search 150/200 instances done, 8364s
+search 160/200 instances done, 9052s
+search 170/200 instances done, 10089s
+search 180/200 instances done, 10466s
+search 190/200 instances done, 11254s
+search 200/200 instances done, 11513s
+{
+ "QR1": {
+  "instance": 39,
+  "inputs": [
+   "RV",
+   "RV_q",
+   "MKT",
+   "SMB",
+   "HML",
+   "RV_a",
+   "IP"
+  ],
+  "lam": 1e-08,
+  "val_mse_scaled": 0.008188509674900372
+ },
+ "QR2": {
+  "instance": 41,
+  "inputs": [
+   "RV",
+   "MKT",
+   "INF",
+   "TB",
+   "RV_q",
+   "DEF",
+   "DP"
+  ],
+  "lam": 1e-08,
+  "val_mse_scaled": 0.008463366041143363
+ },
+ "frozen_at": "2026-11-29T00:12:07+0000",
+ "note": "Written before any test-row feature of Test 9 was computed."
+}
