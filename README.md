@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/1465469102.svg)](https://doi.org/10.5281/zenodo.24398015)
 
-Archived releases: v1.2 doi:10.5281/zenodo.24644688 (current, adds Tests 9 to 11 and the revised manuscript); v1.1 doi:10.5281/zenodo.24444274; v1.0 doi:10.5281/zenodo.24398016. All versions: doi:10.5281/zenodo.24398015.
+Archived releases: v1.3 doi:10.5281/zenodo.24971161 (current, adds the HAR reconciliation, feature trace, Test 12, pipeline checks and manifest); v1.2 doi:10.5281/zenodo.24644688; v1.1 doi:10.5281/zenodo.24444274; v1.0 doi:10.5281/zenodo.24398016. All versions: doi:10.5281/zenodo.24398015.
 
 Code, registrations, results and manuscript for the paper:
 
