@@ -1,0 +1,5 @@
+QR1 registered: 565 rows x 883 columns, numerical rank 565, condition number (nonzero part) 5.26e+04, solver ridge 1e-10 (normal equations)
+QR1 A2        : 12000 rows x 883 columns, numerical rank 883, condition number (nonzero part) 3.65e+07, solver least squares (lstsq)
+QR2 registered: 565 rows x 883 columns, numerical rank 565, condition number (nonzero part) 8.32e+04, solver ridge 1e-10 (normal equations)
+QR2 A2        : 12000 rows x 883 columns, numerical rank 883, condition number (nonzero part) 6.17e+09, solver least squares (lstsq)
+In both cases the forecasting readout is the same rolling ridge (window 571, lambda 1e-8, no intercept) refitted on the surrogate features.

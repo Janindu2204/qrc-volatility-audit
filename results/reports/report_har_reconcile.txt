@@ -1,0 +1,12 @@
+HAR reconciliation (MSE on log RV, 245 test months 1997-08 .. 2017-12)
+published value (Li et al. Table; notebook output 0.14766711624089768): 0.1476
+  0.147667  A  Li et al. code as published (window 570 rows, forecast of month t-1 scored against month t)
+  0.115401  B  A, forecast aligned to the month it is scored against
+  0.115662  C  B, window 571 rows as for the reservoir (= audit HAR)
+  0.115481  D  C, early rows with missing lags dropped instead of zero-filled
+  0.115810  E  C, no intercept (the reservoir readout's policy)
+
+audit HAR from preds_T2T3.npz: 0.115569; max |C - audit| in log RV = 2.24e-02
+
+A vs one-month-lagged naive check: corr(A_t, B_(t-1)) = 1.000000; max |A_t - B_(t-1)| = 0.00e+00
+first scored month 1997-08-31; in A its forecast targets 1997-07-31

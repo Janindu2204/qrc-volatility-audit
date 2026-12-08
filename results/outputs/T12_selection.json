@@ -1,0 +1,163 @@
+{
+ "HARX_own": {
+  "k": 5,
+  "inputs": [
+   "MKT",
+   "TB",
+   "SMB",
+   "IP",
+   "RV_a"
+  ],
+  "val_mse": 0.008463115201717561,
+  "lam": 0.001
+ },
+ "HARX_own_path": [
+  {
+   "k": 0,
+   "inputs": [],
+   "val_mse": 0.00893765310088043,
+   "lam": 1.0
+  },
+  {
+   "k": 1,
+   "inputs": [
+    "MKT"
+   ],
+   "val_mse": 0.008671578718365429,
+   "lam": 0.1
+  },
+  {
+   "k": 2,
+   "inputs": [
+    "MKT",
+    "TB"
+   ],
+   "val_mse": 0.008598261007187037,
+   "lam": 1.0
+  },
+  {
+   "k": 3,
+   "inputs": [
+    "MKT",
+    "TB",
+    "SMB"
+   ],
+   "val_mse": 0.008528953517613569,
+   "lam": 0.1
+  },
+  {
+   "k": 4,
+   "inputs": [
+    "MKT",
+    "TB",
+    "SMB",
+    "IP"
+   ],
+   "val_mse": 0.008467620006785862,
+   "lam": 1e-08
+  },
+  {
+   "k": 5,
+   "inputs": [
+    "MKT",
+    "TB",
+    "SMB",
+    "IP",
+    "RV_a"
+   ],
+   "val_mse": 0.008463115201717561,
+   "lam": 0.001
+  },
+  {
+   "k": 6,
+   "inputs": [
+    "MKT",
+    "TB",
+    "SMB",
+    "IP",
+    "RV_a",
+    "INF"
+   ],
+   "val_mse": 0.008485630037128699,
+   "lam": 0.01
+  }
+ ],
+ "QR1_ESN_own": {
+  "inputs": [
+   "RV",
+   "MKT",
+   "RV_a",
+   "TB",
+   "DP",
+   "SMB",
+   "EP"
+  ],
+  "seed": 3007,
+  "config": [
+   0.3,
+   1.2,
+   1.0
+  ],
+  "val_mse": 0.008069100255417846
+ },
+ "QR1_ESN_equal": {
+  "inputs": [
+   "RV",
+   "MKT",
+   "TB",
+   "DP",
+   "SMB",
+   "INF",
+   "IP"
+  ],
+  "seed": 3020,
+  "config": [
+   0.6,
+   0.9,
+   0.5
+  ],
+  "lam": 0.01,
+  "val_mse": 0.008044850128334712,
+  "evaluations": 49000
+ },
+ "QR2_ESN_own": {
+  "inputs": [
+   "RV",
+   "MKT",
+   "SMB",
+   "TB",
+   "RV_q",
+   "RV_a",
+   "HML"
+  ],
+  "seed": 4062,
+  "config": [
+   0.3,
+   1.2,
+   1.0
+  ],
+  "val_mse": 0.008151336699494232
+ },
+ "QR2_ESN_equal": {
+  "inputs": [
+   "RV",
+   "MKT",
+   "RV_q",
+   "TB",
+   "SMB",
+   "IP",
+   "INF"
+  ],
+  "seed": 4001,
+  "config": [
+   0.6,
+   0.9,
+   0.5
+  ],
+  "lam": 0.001,
+  "val_mse": 0.008094359644659524,
+  "evaluations": 49000
+ },
+ "frozen_at": "2026-12-07T19:10:49+0000",
+ "note": "Written before any Test 12 test-row forecast was computed."
+}

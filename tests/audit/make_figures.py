@@ -36,17 +36,18 @@ fig.tight_layout(rect=(0, 0, 1, 0.88)); fig.savefig(OUT / "sanda1.pdf"); plt.clo
 
 # Fig. 2: forward feature selection, scored on validation vs on test
 S = json.loads((HERE / "out" / "T4b_selection.json").read_text())
-fig, axs = plt.subplots(1, 2, figsize=(W * 2, 1.9), sharey=True)
+fig, axs = plt.subplots(1, 2, figsize=(W * 2, 2.7), sharey=True)
 for ax, d in zip(axs, ("QR1", "QR2")):
+    ax.tick_params(labelsize=8)
     for crit, ls, mk in (("test", "-", "o"), ("val", "--", "s")):
         p = S[f"{d}_{crit}"]
         ax.plot(range(1, 8), [x["test_mse"] for x in p], ls=ls, marker=mk, ms=3, color="k", lw=1,
                 label=f"scored on {'test' if crit == 'test' else 'validation'}")
         for k, x in enumerate(p):
-            ax.annotate(x["added"], (k + 1, x["test_mse"]), fontsize=5.5, xytext=(2, -8 if crit == "test" else 3), textcoords="offset points")
+            ax.annotate(x["added"], (k + 1, x["test_mse"]), fontsize=7.5, xytext=(2, -10 if crit == "test" else 4), textcoords="offset points")
     ax.axhline(mse(P["HAR_te"]), color="k", ls=":", lw=1, label="HAR(1,3,12)")
-    ax.set_title(d); ax.set_xlabel("Number of inputs selected"); ax.set_xticks(range(1, 8))
-axs[0].set_ylabel("Test MSE (log RV)"); axs[1].legend(loc="upper right", frameon=False)
+    ax.set_title(d, fontsize=9); ax.set_xlabel("Number of inputs selected", fontsize=9); ax.set_xticks(range(1, 8))
+axs[0].set_ylabel("Test MSE (log RV)", fontsize=9); axs[1].legend(loc="upper right", frameon=False, fontsize=8)
 fig.tight_layout(); fig.savefig(OUT / "sanda2.pdf"); plt.close(fig)
 
 # Fig. 3: commodity transfer, validation-selected reservoir vs HAR

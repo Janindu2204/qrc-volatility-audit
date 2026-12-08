@@ -1,0 +1,6 @@
+HARX_own {'k': 5, 'inputs': ['MKT', 'TB', 'SMB', 'IP', 'RV_a'], 'val_mse': 0.008463115201717561, 'lam': 0.001}  2s
+QR1 ESN_own {'inputs': ['RV', 'MKT', 'RV_a', 'TB', 'DP', 'SMB', 'EP'], 'seed': 3007, 'config': (0.3, 1.2, 1.0), 'val_mse': 0.008069100255417846}  47s
+QR1 ESN_equal {'inputs': ['RV', 'MKT', 'TB', 'DP', 'SMB', 'INF', 'IP'], 'seed': 3020, 'config': (0.6, 0.9, 0.5), 'lam': 0.01, 'val_mse': 0.008044850128334712, 'evaluations': 49000}  67s
+QR2 ESN_own {'inputs': ['RV', 'MKT', 'SMB', 'TB', 'RV_q', 'RV_a', 'HML'], 'seed': 4062, 'config': (0.3, 1.2, 1.0), 'val_mse': 0.008151336699494232}  161s
+QR2 ESN_equal {'inputs': ['RV', 'MKT', 'RV_q', 'TB', 'SMB', 'IP', 'INF'], 'seed': 4001, 'config': (0.6, 0.9, 0.5), 'lam': 0.001, 'val_mse': 0.008094359644659524, 'evaluations': 49000}  209s
+saved ['AR3_smear', 'AR3_te', 'HARX_own_smear', 'HARX_own_te', 'HARX_own_va', 'HAR_smear', 'HAR_te', 'QR1_ESNeq_smear', 'QR1_ESNeq_te', 'QR1_ESNeq_va', 'QR1_ESNown_smear', 'QR1_ESNown_te', 'QR1_ESNown_va', 'QR1_sel_check_te', 'QR1_sel_icpt_smear', 'QR1_sel_icpt_te', 'QR1_sel_icpt_va', 'QR1_sel_smear', 'QR2_ESNeq_smear', 'QR2_ESNeq_te', 'QR2_ESNeq_va', 'QR2_ESNown_smear', 'QR2_ESNown_te', 'QR2_ESNown_va', 'QR2_sel_check_te', 'QR2_sel_icpt_smear', 'QR2_sel_icpt_te', 'QR2_sel_icpt_va', 'QR2_sel_smear'] 244s
